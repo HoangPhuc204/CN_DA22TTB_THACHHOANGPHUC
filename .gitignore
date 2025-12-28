@@ -1,0 +1,5 @@
+*.rar
+*.zip
+build/
+.dart_tool/
+.pub-cache/
